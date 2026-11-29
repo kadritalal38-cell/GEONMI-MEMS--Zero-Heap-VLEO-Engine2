@@ -23,10 +23,6 @@ The GEONMI-MEMS engine is designed, developed, and maintained strictly as a gree
 
 ---
 
-##  LIVE HIL REAL HARDWARE - Mission Control Dashboard
-
----
-
 ## Executive Overview
 **GEONMI-MEMS** is an advanced aerospace computing engine engineered to address the critical flight dynamics and control challenges of Very Low Earth Orbit (**VLEO ~250 km**) satellite constellations.
 By integrating atmospheric drag compensation, closed-loop micro-propulsion thrust modeling, and resilient state estimation for **GNSS-denied environments**, GEONMI-MEMS provides a comprehensive architecture for constellation station-keeping, precision orbit propagation, and secure satellite-to-satellite link operations.
@@ -56,7 +52,7 @@ A verification test was executed on **Google Colab** using `g++` with strict com
 
 ---
 
-## 📊 Simulation Outputs & Validation Results
+## Simulation Outputs & Validation Results
 
 ![GEONMI Closed-Loop Results](./assets/GEONMI-SIM-RESULTS.png)
 *Closed-Loop Validation @ VLEO 250km | NRLMSISE-00 Atmospheric Model | GNSS-Denied*
@@ -76,7 +72,7 @@ The integrated HTML simulation validates the core claims under real-time constra
 
 ---
 
-## 🛠️ Core Engineering Features
+##  Core Engineering Features
 - **Zero-Heap Memory Allocation:** Fully deterministic execution designed to eliminate memory fragmentation and guarantee predictable real-time performance on microcontrollers.
 - **Cache-Line Optimized Architecture:** Data structures strictly aligned for modern multi-core embedded processors to maximize throughput and minimize latency.
 - **Deterministic Critical Sections:** Custom real-time OS-level safety wrappers ensuring ultra-low overhead interrupt control. Latency <2us (1.4us avg).
@@ -84,7 +80,7 @@ The integrated HTML simulation validates the core claims under real-time constra
 
 ---
 
-## 🔒 Intellectual Property & Official Warning Notice
+## Intellectual Property & Official Warning Notice
 
 * **Sole Owner & Developer:** **Mohamed Talal Kadri**
 * **Direct Contact:**

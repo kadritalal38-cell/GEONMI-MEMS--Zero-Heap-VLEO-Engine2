@@ -36,7 +36,10 @@ The GEONMI-MEMS engine is designed, developed, and maintained strictly as a gree
 **GEONMI-MEMS** is an advanced aerospace computing engine engineered to address the critical flight dynamics and control challenges of Very Low Earth Orbit (**VLEO ~250 km**) satellite constellations.
 By integrating atmospheric drag compensation, closed-loop micro-propulsion thrust modeling, and resilient state estimation for **GNSS-denied environments**, GEONMI-MEMS provides a comprehensive architecture for constellation station-keeping, precision orbit propagation, and secure satellite-to-satellite link operations.
 
----
+---<img width="720" height="1186" alt="Screenshot_٢٠٢٦١١٢٩-٠٢٢٨٢٦_Gallery" src="https://github.com/user-attachments/assets/c7464c36-bf10-46c8-bf8b-9101c15b782c" />
+<img width="1391" height="550" alt="Screenshot_٢٠٢٦١١٢٩-٠٢٢١٣١_Accessibility" src="https://github.com/user-attachments/assets/814d2197-abc7-4c42-8ed5-2af99effc2ac" />
+<img width="670" height="247" alt="Screenshot_٢٠٢٦١١٢٩-٠٢٢٩٣٧_Gallery" src="https://github.com/user-attachments/assets/cf4e502c-9264-4bfc-b56a-a1a6523a3f1a" />
+<img width="1344" height="426" alt="Screenshot_٢٠٢٦١١٢٩-٠٢١٨٠٥_Accessibility" src="https://github.com/user-attachments/assets/f47c6d3f-e3b3-4ab9-81fc-2532e542482e" />
 
 
 

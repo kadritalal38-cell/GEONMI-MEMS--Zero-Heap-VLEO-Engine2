@@ -25,11 +25,6 @@ The GEONMI-MEMS engine is designed, developed, and maintained strictly as a gree
 
 ##  LIVE HIL REAL HARDWARE - Mission Control Dashboard
 
-![GEONMI-MEMS-VLEO-Engine2 HIL Dashboard](./assets/GEONMI-HIL-REAL-HARDWARE.png)
-
-**GEONMI-MEMS-VLEO-Engine2 | SERIAL: /dev/ttyACM0 ● CONNECTED | BAUD: 115200 | MODE: HIL REAL HARDWARE**
-`ALT: 250km | LIVE 100Hz | PID: LOCKED | ZERO-HEAP: PASS
-
 ---
 
 ## Executive Overview

@@ -103,6 +103,8 @@ To validate long-duration orbital stability and real-time fault recovery under s
 
 * **Overall Hardware/SIL Verdict:** `Overall: ALL PASS - HARDWARE TEST PASSED` — Confirming deterministic fault isolation, immediate zero-thrust clamping (`maxCmd=0`) within **4–6 µs** during critical anomalies (`NaN/Inf`, `Comm Loss`, `Low Battery`), and continuous stability across **1,000 high-frequency stress steps**.
 
+> **Note on Thrust Regime:** Unlike the steady-state drag-compensation baseline (`~0.23 mN`), this 5,000,000-cycle endurance run evaluates a **continuous orbital-raising / active-maneuver profile** (`THRUST=25.08 mN` against `DRAG=0.5418 mN`), verifying sustained thermal, power, and memory stability under maximum propulsion load.
+
 <img width="1338" height="538" alt="Screenshot_٢٠٢٦١٢٠١-٠١٢٠٠٨_Chrome" src="https://github.com/user-attachments/assets/93001111-fa0a-4f0e-b989-21968f45215a" />
 <img width="720" height="284" alt="Screenshot_٢٠٢٦١٢٠١-٠١٣٨٥٧_Gallery" src="https://github.com/user-attachments/assets/20e292b1-8029-4932-89f7-f02a88a285a9" />
 

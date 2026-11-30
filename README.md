@@ -5,8 +5,8 @@
 [![Author: Mohamed Talal Kadri](https://img.shields.io/badge/Author-Mohamed%20Talal%20Kadri-orange.svg)]()
 [![Contact: Email](https://img.shields.io/badge/Contact-kadritalal84%40gmail.com-lightgrey.svg)](mailto:kadritalal84@gmail.com)
 <img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/557af804-6636-4bec-9bd1-e1bb1538275d" />
-<img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/2fbabf21-4231-4165-b223-41132eb6b1a1" />
 
+<img width="673" height="410" alt="Screenshot_٢٠٢٦١٢٠١-٠١٤٣١٣_Gallery" src="https://github.com/user-attachments/assets/da23397d-bc81-4399-9f62-36acb75a97b2" />
 https://github.com/user-attachments/assets/d9a2f3f4-e629-4b33-9e55-1d105eff86f6
 
 Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
@@ -107,7 +107,8 @@ To validate long-duration orbital stability and real-time fault recovery under s
 <img width="720" height="284" alt="Screenshot_٢٠٢٦١٢٠١-٠١٣٨٥٧_Gallery" src="https://github.com/user-attachments/assets/20e292b1-8029-4932-89f7-f02a88a285a9" />
 
 ---
-*(Attach the Engineering Telemetry Infographic followed directly by the 5M-Cycle and SIL Console Screenshots below for visual verification)*
+
+<img width="1371" height="740" alt="image_d741a4a4" src="https://github.com/user-attachments/assets/3ea5dac9-eac2-496c-be67-ed89e4c38b54" />
 
 
 ##  Core Engineering Features

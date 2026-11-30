@@ -4,10 +4,10 @@
 [![Domain: VLEO Spacecraft Dynamics](https://img.shields.io/badge/Domain-Aerospace%20%26%20GNC-green.svg)]()
 [![Author: Mohamed Talal Kadri](https://img.shields.io/badge/Author-Mohamed%20Talal%20Kadri-orange.svg)]()
 [![Contact: Email](https://img.shields.io/badge/Contact-kadritalal84%40gmail.com-lightgrey.svg)](mailto:kadritalal84@gmail.com)
-<img width="1920" height="1280" alt="Image" src="https://github.com/user-attachments/assets/557af804-6636-4bec-9bd1-e1bb1538275d" />
+
 
 <img width="673" height="410" alt="Screenshot_٢٠٢٦١٢٠١-٠١٤٣١٣_Gallery" src="https://github.com/user-attachments/assets/da23397d-bc81-4399-9f62-36acb75a97b2" />
-https://github.com/user-attachments/assets/d9a2f3f4-e629-4b33-9e55-1d105eff86f6
+
 
 Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
 

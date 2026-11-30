@@ -71,6 +71,45 @@ The integrated HTML simulation validates the core claims under real-time constra
 
 ---
 
+## Extended C++17 Verification: Endurance & Fault-Injection Benchmarks
+
+To validate long-duration orbital stability and real-time fault recovery under strict **C++17** (`g++ -std=c++17 -O2 -Wall -Wextra`) and **Zero-Heap** constraints, two verification suites were executed on Google Colab. Below is the complete structural breakdown of the console telemetry captured in the attached verification screenshots:
+
+---
+
+### 1. 5,000,000-Cycle Continuous Endurance Benchmark (`250 kg @ 250 km VLEO`)
+* **Build & Memory Architecture:** Compiled via `!g++ -std=c++17 -O2 -Wall -Wextra -o geonmi geonmi.cpp -lm && ./geonmi` enforcing `Language: C++17`, `Zero-Heap`, and `No Malloc` across **5,000,000 consecutive cycles** completed in **~5 seconds** (~1.0 µs/cycle execution latency).
+* **Initial Mission Configuration:** `MASS=250.0kg` | `ALT=250.0km` | `AREA=0.80m2` | `Cd=2.2` | `ISP=1200s` | `THRUST=25.0mN`.
+* **Step-by-Step Console Telemetry Stream (Extracted from Execution Log):**
+  * **Cycle 1,000,000 / 5,000,000:** `ALT=249.00km` | `THRUST=25.08mN` | `DRAG=0.5418mN` | `PWR=295.1W` | `SOC=97.5%` | `STATE=NOMINAL` | `CRC16=0xB4B8` | **OK**
+  * **Cycle 2,000,000 / 5,000,000:** `ALT=249.00km` | `THRUST=25.08mN` | `DRAG=0.5418mN` | `PWR=295.1W` | `SOC=97.5%` | `STATE=NOMINAL` | `CRC16=0x3704` | **OK**
+  * **Cycle 3,000,000 / 5,000,000:** `ALT=249.00km` | `THRUST=25.08mN` | `DRAG=0.5418mN` | `PWR=295.1W` | `SOC=97.5%` | `STATE=NOMINAL` | `CRC16=0x08C2` | **OK**
+  * **Cycle 4,000,000 / 5,000,000:** `ALT=249.00km` | `THRUST=25.08mN` | `DRAG=0.5418mN` | `PWR=295.1W` | `SOC=97.5%` | `STATE=NOMINAL` | `CRC16=0x74B5` | **OK**
+  * **Cycle 5,000,000 / 5,000,000:** `ALT=249.00km` | `THRUST=25.08mN` | `DRAG=0.5418mN` | `PWR=295.1W` | `SOC=97.5%` | `STATE=NOMINAL` | `CRC16=0x49A5` | **OK**
+* **Final Execution Verdict:** `TOTAL_CYCLES=5000000 | OK=5000000 | FAIL=0 | LAST_CRC=0x49A5` — Status: `GEONMI-MEMS TELEMETRY OK - C++17 - 250kg - ZERO-HEAP - NO MALLOC - NO CRASH - 5M CYCLES`.
+
+---
+
+### 2. Software-in-the-Loop (SIL) Fault-Injection & Stress Test (`C++17`)
+* **Structural Fault-Response Matrix (Extracted from SIL Console Output):**
+
+| Test Scenario | Execution Steps | Safe Mode Triggers (`safeMode`) | Timing Overruns (`overrun`) | Max Elapsed Time (`maxElapsedUs`) | Max Thrust Command (`maxCmd`) | Status |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`1_NaN_Inf_OutOfBounds`** | 5 | 5 | 0 | 4 µs | 0 | **PASS** |
+| **`2_Nominal_Overrun`** | 20 | 0 | 1 | 15,001 µs | 10.5005 | **PASS** |
+| **`3_Comm_Loss`** | 10 | 7 | 0 | 5 µs | 0 | **PASS** |
+| **`4_Low_Battery`** | 10 | 4 | 0 | 6 µs | 0 | **PASS** |
+| **`5_Stress_1000_Steps`** | 1000 | 0 | 5 | 12,000 µs | 10.4 | **PASS** |
+
+* **Overall Hardware/SIL Verdict:** `Overall: ALL PASS - HARDWARE TEST PASSED` — Confirming deterministic fault isolation, immediate zero-thrust clamping (`maxCmd=0`) within **4–6 µs** during critical anomalies (`NaN/Inf`, `Comm Loss`, `Low Battery`), and continuous stability across **1,000 high-frequency stress steps**.
+
+<img width="1338" height="538" alt="Screenshot_٢٠٢٦١٢٠١-٠١٢٠٠٨_Chrome" src="https://github.com/user-attachments/assets/93001111-fa0a-4f0e-b989-21968f45215a" />
+<img width="720" height="284" alt="Screenshot_٢٠٢٦١٢٠١-٠١٣٨٥٧_Gallery" src="https://github.com/user-attachments/assets/20e292b1-8029-4932-89f7-f02a88a285a9" />
+
+---
+*(Attach the Engineering Telemetry Infographic followed directly by the 5M-Cycle and SIL Console Screenshots below for visual verification)*
+
+
 ##  Core Engineering Features
 - **Zero-Heap Memory Allocation:** Fully deterministic execution designed to eliminate memory fragmentation and guarantee predictable real-time performance on microcontrollers.
 - **Cache-Line Optimized Architecture:** Data structures strictly aligned for modern multi-core embedded processors to maximize throughput and minimize latency.

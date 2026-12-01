@@ -88,7 +88,6 @@ To confirm nominal performance for the primary **15 kg** spacecraft class at **2
 * **Telemetry Output:** `Final Velocity: 8083.29 m/s` | `Battery: 450 / 500 Wh` | `Errors: 0`
 * **Execution Verdict:** `Status: PASS - No Malloc - No Crash`
 
-![15kg VLEO 5M Cycles Verification]
 
 <img width="1321" height="575" alt="Screenshot_٢٠٢٦١٢٠١-١١٣٦٥٢_Chrome" src="https://github.com/user-attachments/assets/ef058423-26f4-41b3-828a-e7fa9ffe3413" />
 

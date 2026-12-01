@@ -9,7 +9,6 @@
 
 <img width="1904" height="1328" alt="IMG-20261201-WA4157" src="https://github.com/user-attachments/assets/f292c46f-08c8-4072-96df-2d1d4ed06f21" />
 
-Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
 
 ## Civil Compliance & Eco-Friendly Design Notice
 The GEONMI-MEMS engine is designed, developed, and maintained strictly as a green, eco-friendly, and civil-use technology optimized for climate intelligence, ozone tracking, and space debris monitoring. This framework does not incorporate military-grade specifications, nor is it engineered for defense-classified applications. By prioritizing sustainable orbit life management and eco-friendly mission profiles, intellectual property transfers and technology licensing remain fully aligned with global civil space compliance and environmental sustainability standards.

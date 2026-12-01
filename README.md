@@ -110,6 +110,7 @@ To validate long-duration orbital stability and real-time fault recovery under s
   * **Cycle 5,000,000 / 5,000,000:** `ALT=249.00km` | `THRUST=25.08mN` | `DRAG=0.5418mN` | `PWR=295.1W` | `SOC=97.5%` | `STATE=NOMINAL` | `CRC16=0x49A5` | **OK**
 * **Final Execution Verdict:** `TOTAL_CYCLES=5000000 | OK=5000000 | FAIL=0 | LAST_CRC=0x49A5` — Status: `GEONMI-MEMS TELEMETRY OK - C++17 - 250kg - ZERO-HEAP - NO MALLOC - NO CRASH - 5M CYCLES`.
 
+<img width="706" height="262" alt="Screenshot_٢٠٢٦١٢٠١-٢٣٠٠٥٥_Chrome" src="https://github.com/user-attachments/assets/913593de-62da-4a96-92c1-6a64a02df0a8" />
 ### Additional Verification: VLEO Drag Compensation Test (250 km)
 
 Expanding upon the initial verification case, the propulsion model was further evaluated under aerodynamic drag conditions at an altitude of **250 km** to validate sustained station-keeping capability.

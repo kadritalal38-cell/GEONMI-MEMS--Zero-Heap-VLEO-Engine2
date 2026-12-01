@@ -29,6 +29,12 @@ By integrating atmospheric drag compensation, closed-loop micro-propulsion thrus
 
 ## Google Colab Verification & Test Run
 
+## Extended C++17 Verification: Endurance & Fault-Injection Benchmarks
+
+> **Engineering Note on Thrust & Mass Regimes:** While optimized for 15 kg class VLEO microsatellites (`~0.23 mN`), the 5M-cycle run below tests an active orbital-raising profile (`THRUST=25.08 mN` vs `DRAG=0.5418 mN`) scaled to a 250 kg spacecraft to validate thermal/power stability and cross-class scalability.
+
+To validate long-duration orbital stability and real-time fault recovery under strict **C++17** and **Zero-Heap** constraints, two verification suites were executed. Below is the complete structural breakdown of the console telemetry:
+
 A verification test was executed on **Google Colab** using `g++` with strict compiler flags (`-std=c++17 -O2 -Wall -Wextra -Werror -pedantic`) across 8 simulation cycles (`Cycle 1` through `Cycle 8`), covering telemetry serialization (`13` bytes with `CRC16`), hardware control register updates (`HW_CTRL`), mode transitions (`Mode: 0` to `Mode: 1`), and fault detection/isolation/recovery alerts (`FDIR Alert: 2`).
 
 > **Reference Screenshots:** See the attached Colab execution captures showing the C++17 build/run output (`Screenshot_20261129-022131_Accessibility.jpg` and `Screenshot_20261129-022937_Gallery.jpg`) and the notebook implementation/output view (`Screenshot_20261129-022826_Gallery.jpg`).

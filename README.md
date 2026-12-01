@@ -109,15 +109,13 @@ To validate long-duration orbital stability and real-time fault recovery under s
 
 * **Overall Hardware/SIL Verdict:** `Overall: ALL PASS - HARDWARE TEST PASSED` — Confirming deterministic fault isolation, immediate zero-thrust clamping (`maxCmd=0`) within **4–6 µs** during critical anomalies (`NaN/Inf`, `Comm Loss`, `Low Battery`), and continuous stability across **1,000 high-frequency stress steps**.
 
-> **Note on Thrust Regime:** Unlike the steady-state drag-compensation baseline (`~0.23 mN`), this 5,000,000-cycle endurance run evaluates a **continuous orbital-raising / active-maneuver profile** (`THRUST=25.08 mN` against `DRAG=0.5418 mN`), verifying sustained thermal, power, and memory stability under maximum propulsion load.
 
 <img width="1338" height="538" alt="Screenshot_٢٠٢٦١٢٠١-٠١٢٠٠٨_Chrome" src="https://github.com/user-attachments/assets/93001111-fa0a-4f0e-b989-21968f45215a" />
 <img width="720" height="284" alt="Screenshot_٢٠٢٦١٢٠١-٠١٣٨٥٧_Gallery" src="https://github.com/user-attachments/assets/20e292b1-8029-4932-89f7-f02a88a285a9" />
 
 ---
 
-<img width="1371" height="740" alt="image_d741a4a4" src="https://github.com/user-attachments/assets/3ea5dac9-eac2-496c-be67-ed89e4c38b54" />
-
+<img width="1260" height="724" alt="image_c88e592e" src="https://github.com/user-attachments/assets/5fc95bc6-a156-465f-bb69-f50516827c33" />
 
 ##  Core Engineering Features
 - **Zero-Heap Memory Allocation:** Fully deterministic execution designed to eliminate memory fragmentation and guarantee predictable real-time performance on microcontrollers.
@@ -132,6 +130,6 @@ To validate long-duration orbital stability and real-time fault recovery under s
 * **Sole Owner & Developer:** **Mohamed Talal Kadri**
 * **Direct Contact:**
 * talal.works38@gmail.com
-* [kadritalal84@gmail.com]
+* kadritalal38@gmail.com 
 
 > **Official Warning:** All rights reserved © 2026 Mohamed Talal Kadri. The GEONMI-MEMS engine architecture, source code, algorithms, hardware schematics, and associated documentation are proprietary intellectual property. Unauthorized copying, distribution, modification, reverse engineering, or commercial exploitation of any part of this project—in whole or in part—is strictly prohibited without prior written consent and a formal Non-Disclosure Agreement (NDA) with the owner. Legal action will be pursued against any unauthorized use or infringement.

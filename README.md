@@ -75,6 +75,24 @@ The integrated HTML simulation validates the core claims under real-time constra
 
 > Note: This chart represents high-level mission outputs and telemetry results only. Core proprietary algorithms and hardware schematics remain private under Proprietary IP and are shared under NDA only.
 
+
+**Engineering Note on Multi-Class Mass Scalability:** The GEONMI-MEMS engine was verified across two distinct spacecraft mass regimes over 5,000,000 continuous cycles to confirm cross-class scalability:
+* **15 kg Primary Target Profile (VLEO Microsatellite):** Validates nominal flight dynamics, orbital velocity stability (`8083.29 m/s`), and battery management (`450 / 500 Wh`) at `250 km` altitude.
+* **250 kg Scaled Profile (Active Orbit-Raising):** Validates thermal/power stability and closed-loop thrust scalability (`THRUST=25.08 mN` vs `DRAG=0.5418 mN`).
+
+### Primary Target Verification: 15 kg VLEO Microsatellite (5,000,000 Cycles)
+
+To confirm nominal performance for the primary **15 kg** spacecraft class at **250 km VLEO**, a dedicated 5,000,000-cycle endurance run was executed under strict **Zero-Heap / No Malloc** constraints:
+
+* **Configuration & State:** `Mass: 15 kg` | `Altitude: 250 km` | `Cycles: 5,000,000`
+* **Telemetry Output:** `Final Velocity: 8083.29 m/s` | `Battery: 450 / 500 Wh` | `Errors: 0`
+* **Execution Verdict:** `Status: PASS - No Malloc - No Crash`
+
+![15kg VLEO 5M Cycles Verification]
+
+<img width="1321" height="575" alt="Screenshot_٢٠٢٦١٢٠١-١١٣٦٥٢_Chrome" src="https://github.com/user-attachments/assets/ef058423-26f4-41b3-828a-e7fa9ffe3413" />
+
+
 ---
 
 ## Extended C++17 Verification: Endurance & Fault-Injection Benchmarks

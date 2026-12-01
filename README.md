@@ -6,8 +6,8 @@
 [![Contact: Email](https://img.shields.io/badge/Contact-kadritalal84%40gmail.com-lightgrey.svg)](mailto:kadritalal84@gmail.com)
 
 
-<img width="673" height="410" alt="Screenshot_٢٠٢٦١٢٠١-٠١٤٣١٣_Gallery" src="https://github.com/user-attachments/assets/da23397d-bc81-4399-9f62-36acb75a97b2" />
 
+<img width="1904" height="1328" alt="IMG-20261201-WA4157" src="https://github.com/user-attachments/assets/f292c46f-08c8-4072-96df-2d1d4ed06f21" />
 
 Disclaimer: All financial figures provided herein are purely hypothetical, estimated for illustrative purposes only, and do not constitute a binding rule or official guarantee.
 
@@ -131,7 +131,7 @@ To validate long-duration orbital stability and real-time fault recovery under s
 
 ---
 
-<img width="1260" height="724" alt="image_c88e592e" src="https://github.com/user-attachments/assets/5fc95bc6-a156-465f-bb69-f50516827c33" />
+
 
 ##  Core Engineering Features
 - **Zero-Heap Memory Allocation:** Fully deterministic execution designed to eliminate memory fragmentation and guarantee predictable real-time performance on microcontrollers.

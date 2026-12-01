@@ -119,7 +119,7 @@ Expanding upon the initial verification case, the propulsion model was further e
 * **Aerodynamic Drag Profile:** At this altitude, atmospheric drag exerts a force of **0.721 mN** (2.88e-06 m/s² deceleration), inducing an uncompensated orbital decay rate of **-426.3 m/day**.
 * **Verification Result:** Operating at a **1.39x Thrust-to-Drag margin**, the GEONMI-MEMS thruster fully counteracts the aerodynamic drag, confirming **0.0 m/day net altitude decay** and validating nominal station-keeping performance.
 
-
+<img width="446" height="144" alt="Screenshot_٢٠٢٦١٢٠١-٢٢٤٣٠٦_Gallery" src="https://github.com/user-attachments/assets/f90c8270-3c4e-4d76-acc2-d53d670b56c4" />
 ---
 
 ### 2. Software-in-the-Loop (SIL) Fault-Injection & Stress Test (`C++17`)

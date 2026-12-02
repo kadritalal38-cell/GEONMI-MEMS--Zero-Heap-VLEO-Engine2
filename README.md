@@ -48,11 +48,8 @@ A verification test was executed on **Google Colab** using `g++` with strict com
 | **Orbital Regime** | Low Earth Orbit (LEO) | Low Earth Orbit (LEO) | No regime mismatch—both altitudes represent LEO operating conditions in the simulation harness. |
 | **Core Algorithm Logic** | Full / Proprietary | Encapsulated / Wrapped | Internal proprietary logic is wrapped/abstracted during testing to preserve confidentiality while validating interfaces, state transitions, and packet integrity (`CRC16`). |
 
-<img width="1391" height="550" alt="Screenshot_٢٠٢٦١١٢٩-٠٢٢١٣١_Accessibility" src="https://github.com/user-attachments/assets/814d2197-abc7-4c42-8ed5-2af99effc2ac" />
-<img width="670" height="247" alt="Screenshot_٢٠٢٦١١٢٩-٠٢٢٩٣٧_Gallery" src="https://github.com/user-attachments/assets/cf4e502c-9264-4bfc-b56a-a1a6523a3f1a" />
-<img width="1344" height="426" alt="Screenshot_٢٠٢٦١١٢٩-٠٢١٨٠٥_Accessibility" src="https://github.com/user-attachments/assets/f47c6d3f-e3b3-4ab9-81fc-2532e542482e" />
 
-
+<img width="1363" height="558" alt="Screenshot_٢٠٢٦١٢٠٢-١٥٣٥٢٩_Chrome" src="https://github.com/user-attachments/assets/f9507170-b597-4b21-bb39-4555c2920b42" />
 
 ---
 

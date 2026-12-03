@@ -126,7 +126,10 @@ Validation of Dynamic Orbital "Breathing" Physics and Time-Reversibility (C++17 
 <img width="1415" height="578" alt="Screenshot_٢٠٢٦١٢٠٣-١٥٤٣٢١_Gallery" src="https://github.com/user-attachments/assets/e3fcfa36-7d01-4e2a-b6e7-6818a054e371" />
 
 * **Numerical Stability of Time-Reversibility (`reverse_physics_check.cpp`):** Performs a **600-second forward physical integration**, followed by a **time-reversed integration (using -dt)** to return to `t=0`. The simulation returned to its initial state with a microscopic positional deviation of **0.000004 meters (4 micrometers)** and a velocity deviation of **0.000000 m/s**, confirming the high-order numerical conservation properties of the formulation.
-* 
+
+  * *Telemetry & Display Note: In the console screenshot below, `Speed (km/h): 7.755057` reflects a display-string typo for orbital velocity in **`km/s`** (`7.755 km/s`), while internal physics calculations execute strictly in standard SI/km-s units. Minor browser auto-translation artifacts in the UI do not affect numerical execution.*
+
+  
 <img width="704" height="331" alt="Screenshot_٢٠٢٦١٢٠٣-١٥٥٥٢٥_Gallery" src="https://github.com/user-attachments/assets/0287f7a7-7527-489e-88bb-d69355440811" />
 
 ### Additional Verification: VLEO Drag Compensation Test (250 km)

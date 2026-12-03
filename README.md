@@ -125,6 +125,8 @@ To verify the accuracy of the numerical integration and ensure the absence of ma
 Validation of Dynamic Orbital "Breathing" Physics and Time-Reversibility (C++17 / C17) ![Dynamic Orbit Validation 5M](Link to first image here)
 
 * **Numerical Stability of Time-Reversibility (`reverse_physics_check.cpp`):** Performs a **600-second forward physical integration**, followed by a **time-reversed integration (using -dt)** to return to `t=0`. The simulation returned to its initial state with a microscopic positional deviation of **0.000004 meters (4 micrometers)** and a velocity deviation of **0.000000 m/s**, confirming the high-order numerical conservation properties of the formulation.
+<img width="1415" height="578" alt="Screenshot_٢٠٢٦١٢٠٣-١٥٤٣٢١_Gallery" src="https://github.com/user-attachments/assets/4d4428bd-d7c3-4cd3-8718-b5bfe1dd0ec0" />
+
 
 ### Additional Verification: VLEO Drag Compensation Test (250 km)
 

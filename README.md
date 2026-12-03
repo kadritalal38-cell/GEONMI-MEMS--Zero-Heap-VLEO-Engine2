@@ -116,13 +116,8 @@ To validate long-duration orbital stability and real-time fault recovery under s
 To verify the accuracy of the numerical integration and ensure the absence of mathematical drift during long-term propagation, two additional physics benchmarks were implemented:
 
 * **Dynamic Orbital Propagation (`geonmi_250kg_sub_sim.c`):** Demonstrates real-time atmospheric drag coupling over **5,000,000 iterations** (`FAIL=0`). The aerodynamic drag responds dynamically to changes in orbital altitude (from `248.93 km` to `254.38 km`, resulting in a drag force variation from `1.6194 mN` to `1.4640 mN`), while maintaining a battery state-of-charge of `97.5%`.
+The benchmark was executed under a continuous solar-balanced power regime, maintaining a steady 97.5% battery SOC across all 5,000,000 active thrust cycles.
 
-
-
-
-
-
-Validation of Dynamic Orbital "Breathing" Physics and Time-Reversibility (C++17 / C17) ![Dynamic Orbit Validation 5M]
 <img width="1415" height="578" alt="Screenshot_٢٠٢٦١٢٠٣-١٥٤٣٢١_Gallery" src="https://github.com/user-attachments/assets/e3fcfa36-7d01-4e2a-b6e7-6818a054e371" />
 
 * **Numerical Stability of Time-Reversibility (`reverse_physics_check.cpp`):** Performs a **600-second forward physical integration**, followed by a **time-reversed integration (using -dt)** to return to `t=0`. The simulation returned to its initial state with a microscopic positional deviation of **0.000004 meters (4 micrometers)** and a velocity deviation of **0.000000 m/s**, confirming the high-order numerical conservation properties of the formulation.

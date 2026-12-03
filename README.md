@@ -111,7 +111,7 @@ To validate long-duration orbital stability and real-time fault recovery under s
 
 ---
 
-### 3. Validation of Dynamic Orbital "Breathing" Physics and Time-Reversibility (C++17 / C17)
+### 2. Validation of Dynamic Orbital "Breathing" Physics and Time-Reversibility (C++17 / C17)
 
 To verify the accuracy of the numerical integration and ensure the absence of mathematical drift during long-term propagation, two additional physics benchmarks were implemented:
 
@@ -139,7 +139,7 @@ Expanding upon the initial verification case, the propulsion model was further e
 <img width="446" height="144" alt="Screenshot_٢٠٢٦١٢٠١-٢٢٤٣٠٦_Gallery" src="https://github.com/user-attachments/assets/f90c8270-3c4e-4d76-acc2-d53d670b56c4" />
 ---
 
-### 2. Software-in-the-Loop (SIL) Fault-Injection & Stress Test (`C++17`)
+### 3. Software-in-the-Loop (SIL) Fault-Injection & Stress Test (`C++17`)
 * **Structural Fault-Response Matrix (Extracted from SIL Console Output):**
 
 | Test Scenario | Execution Steps | Safe Mode Triggers (`safeMode`) | Timing Overruns (`overrun`) | Max Elapsed Time (`maxElapsedUs`) | Max Thrust Command (`maxCmd`) | Status |

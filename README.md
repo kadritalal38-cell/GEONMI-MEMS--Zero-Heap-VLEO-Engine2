@@ -187,6 +187,10 @@ To validate full 6-DOF attitude stabilization, aerodynamic torque rejection, and
 - **Deterministic Critical Sections:** Custom real-time OS-level safety wrappers ensuring ultra-low overhead interrupt control. Latency <2us (1.4us avg).
 - **Fault-Resilient Telemetry Management:** Integrated circular logging buffers and error-correction protocols designed to maintain data integrity under severe space environment conditions.
 
+
+* **Modular Core-and-Extension Architecture:** Decouples the primary `15 kg` microsatellite core from the `250 kg` heavy-class extension module within a unified repository structure—preserving core deterministic integrity while natively covering intermediate spacecraft mass envelopes (15 kg – 250 kg) without code duplication.
+
+
 ---
 
 ## Intellectual Property & Official Warning Notice

@@ -154,7 +154,15 @@ Expanding upon the initial verification case, the propulsion model was further e
 
 ---
 
+### 4. Coupled 6-DOF Orbit-Attitude & 35-Minute Eclipse Survival Benchmark (`C17`)
 
+To validate full 6-DOF attitude stabilization, aerodynamic torque rejection, and power-thermal transitions during orbital eclipse phases under severe atmospheric storm conditions, a coupled simulation (`vleo_250kg_6dof_royal_benchmark.c`) was executed over **10,800 seconds (3 hours)** at an extreme **185 km** VLEO altitude:
+
+* **Severe Environment & Eclipse Profile:** Simulated a **35-minute eclipse window** (`T+1800s` to `T+3600s`) where thruster firing was suspended (`Thr: 0mN`) to preserve battery state-of-charge, followed by seamless autonomous thrust resumption (`Thr: 25mN`) upon sunlight re-entry (`T+4500s`).
+* **Attitude Recovery & Aerodynamic Torque Rejection:** Recovered from an initial `12.00°` attitude error, saturated reaction wheels (`RW: SAT`), and a transient storm-induced peak attitude excursion of **20.60°** back to nominal stabilization (`RW: NOM`), maintaining pointing accuracy within **0.19°–0.26°** despite peak storm drag reaching **138.85 mN** at `161.26 km`.
+* **6-DOF Time-Reversibility Verification:** Reverse-time integration (`-dt`) confirmed **0.000000 m** positional drift and **0.000000** quaternion attitude drift.
+
+<img width="1361" height="470" alt="Screenshot_٢٠٢٦١٢٠٤-١٦٥٢١٣_Chrome" src="https://github.com/user-attachments/assets/a7f3e3ff-32ae-4065-8acc-9770b7244615" />
 
 ##  Core Engineering Features
 - **Zero-Heap Memory Allocation:** Fully deterministic execution designed to eliminate memory fragmentation and guarantee predictable real-time performance on microcontrollers.

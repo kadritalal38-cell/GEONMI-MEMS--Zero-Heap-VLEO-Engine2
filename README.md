@@ -1,4 +1,5 @@
 # GEONMI-MEMS Engine
+
 [![Project Status: Proprietary Architecture](https://img.shields.io/badge/Status-Proprietary%20IP-red.svg)]()
 [![Core Language: C++17](https://img.shields.io/badge/Language-C%2B%2B17-blue.svg)]()
 [![Domain: VLEO Spacecraft Dynamics](https://img.shields.io/badge/Domain-Aerospace%20%26%20GNC-green.svg)]()
@@ -49,7 +50,9 @@ A verification test was executed on **Google Colab** using `g++` with strict com
 | **Core Algorithm Logic** | Full / Proprietary | Encapsulated / Wrapped | Internal proprietary logic is wrapped/abstracted during testing to preserve confidentiality while validating interfaces, state transitions, and packet integrity (`CRC16`). |
 
 
+
 <img width="1363" height="558" alt="Screenshot_٢٠٢٦١٢٠٢-١٥٣٥٢٩_Chrome" src="https://github.com/user-attachments/assets/f9507170-b597-4b21-bb39-4555c2920b42" />
+
 
 ---
 
@@ -85,7 +88,9 @@ To confirm nominal performance for the primary **15 kg** spacecraft class at **2
 * **Execution Verdict:** `Status: PASS - No Malloc - No Crash`
 
 
+
 <img width="1321" height="575" alt="Screenshot_٢٠٢٦١٢٠١-١١٣٦٥٢_Chrome" src="https://github.com/user-attachments/assets/ef058423-26f4-41b3-828a-e7fa9ffe3413" />
+
 
 
 ---
@@ -107,7 +112,9 @@ To validate long-duration orbital stability and real-time fault recovery under s
   * **Cycle 5,000,000 / 5,000,000:** `ALT=249.00km` | `THRUST=25.08mN` | `DRAG=0.5418mN` | `PWR=295.1W` | `SOC=97.5%` | `STATE=NOMINAL` | `CRC16=0x49A5` | **OK**
 * **Final Execution Verdict:** `TOTAL_CYCLES=5000000 | OK=5000000 | FAIL=0 | LAST_CRC=0x49A5` — Status: `GEONMI-MEMS TELEMETRY OK - C++17 - 250kg - ZERO-HEAP - NO MALLOC - NO CRASH - 5M CYCLES`.
 
+
 <img width="706" height="262" alt="Screenshot_٢٠٢٦١٢٠١-٢٣٠٠٥٥_Chrome" src="https://github.com/user-attachments/assets/913593de-62da-4a96-92c1-6a64a02df0a8" />
+
 
 ---
 
@@ -116,14 +123,20 @@ To validate long-duration orbital stability and real-time fault recovery under s
 To verify the accuracy of the numerical integration and ensure the absence of mathematical drift during long-term propagation, two additional physics benchmarks were implemented:
 
 * **Dynamic Orbital Propagation (`geonmi_250kg_sub_sim.c`):** Demonstrates real-time atmospheric drag coupling over **5,000,000 iterations** (`FAIL=0`). The aerodynamic drag responds dynamically to changes in orbital altitude (from `248.93 km` to `254.38 km`, resulting in a drag force variation from `1.6194 mN` to `1.4640 mN`), while maintaining a battery state-of-charge of `97.5%`.
+
+* 
 <img width="1374" height="426" alt="Screenshot_٢٠٢٦١٢٠٣-٢١١٢١٠_Gallery" src="https://github.com/user-attachments/assets/80db525e-3662-4e32-911b-621756f3d65f" />
+
+
 
 * **Numerical Stability of Time-Reversibility (`reverse_physics_check.cpp`):** Performs a **600-second forward physical integration**, followed by a **time-reversed integration (using -dt)** to return to `t=0`. The simulation returned to its initial state with a microscopic positional deviation of **0.000004 meters (4 micrometers)** and a velocity deviation of **0.000000 m/s**, confirming the high-order numerical conservation properties of the formulation.
 
   * *Telemetry & Display Note: In the console screenshot below, `Speed (km/h): 7.755057` reflects a display-string typo for orbital velocity in **`km/s`** (`7.755 km/s`), while internal physics calculations execute strictly in standard SI/km-s units. Minor browser auto-translation artifacts in the UI do not affect numerical execution.*
 
+
   
 <img width="704" height="331" alt="Screenshot_٢٠٢٦١٢٠٣-١٥٥٥٢٥_Gallery" src="https://github.com/user-attachments/assets/0287f7a7-7527-489e-88bb-d69355440811" />
+
 
 ### Additional Verification: VLEO Drag Compensation Test (250 km)
 
@@ -150,7 +163,9 @@ Expanding upon the initial verification case, the propulsion model was further e
 * **Overall Hardware/SIL Verdict:** `Overall: ALL PASS - HARDWARE TEST PASSED` — Confirming deterministic fault isolation, immediate zero-thrust clamping (`maxCmd=0`) within **4–6 µs** during critical anomalies (`NaN/Inf`, `Comm Loss`, `Low Battery`), and continuous stability across **1,000 high-frequency stress steps**.
 
 
+
 <img width="720" height="284" alt="Screenshot_٢٠٢٦١٢٠١-٠١٣٨٥٧_Gallery" src="https://github.com/user-attachments/assets/20e292b1-8029-4932-89f7-f02a88a285a9" />
+
 
 ---
 
@@ -162,7 +177,9 @@ To validate full 6-DOF attitude stabilization, aerodynamic torque rejection, and
 * **Attitude Recovery & Aerodynamic Torque Rejection:** Recovered from an initial `12.00°` attitude error, saturated reaction wheels (`RW: SAT`), and a transient storm-induced peak attitude excursion of **20.60°** back to nominal stabilization (`RW: NOM`), maintaining pointing accuracy within **0.19°–0.26°** despite peak storm drag reaching **138.85 mN** at `161.26 km`.
 * **6-DOF Time-Reversibility Verification:** Reverse-time integration (`-dt`) confirmed **0.000000 m** positional drift and **0.000000** quaternion attitude drift.
 
+
 <img width="1361" height="470" alt="Screenshot_٢٠٢٦١٢٠٤-١٦٥٢١٣_Chrome" src="https://github.com/user-attachments/assets/a7f3e3ff-32ae-4065-8acc-9770b7244615" />
+
 
 ##  Core Engineering Features
 - **Zero-Heap Memory Allocation:** Fully deterministic execution designed to eliminate memory fragmentation and guarantee predictable real-time performance on microcontrollers.

@@ -188,7 +188,8 @@ To validate full 6-DOF attitude stabilization, aerodynamic torque rejection, and
 - **Fault-Resilient Telemetry Management:** Integrated circular logging buffers and error-correction protocols designed to maintain data integrity under severe space environment conditions.
 
 
-* **Modular Core-and-Extension Architecture:** Decouples the primary `15 kg` microsatellite core from the `250 kg` heavy-class extension module within a unified repository structure—preserving core deterministic integrity while natively covering intermediate spacecraft mass envelopes (15 kg – 250 kg) without code duplication.
+* **Modular Core-and-Extension Architecture:** Separates the primary `15 kg` microsatellite core from a dedicated `250 kg` class extension module within a unified repository—preserving core deterministic integrity while enabling seamless scalability across the entire `15 kg – 250 kg` spacecraft envelope.
+
 
 
 ---
